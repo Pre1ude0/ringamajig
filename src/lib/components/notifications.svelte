@@ -207,7 +207,9 @@
         border: inherit;
         border-radius: 50%;
         padding: 7px;
-        aspect-ratio: 1;
+        width: 26px;
+        height: 26px;
+        box-sizing: border;
         display: flex;
         align-items: center;
         justify-content: center;
